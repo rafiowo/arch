@@ -21,7 +21,9 @@
     "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
   },
   "network": {
-    "format-wifi": "\uf1eb {essid}",
+//    "format-wifi": "\uf1eb",
+    "format-wifi": "/uf1eb",
+    "tooltip-format-wifi": "{essid} ({signalStrength}%)",
     "format-ethernet": "wired",
     "format-disconnected": "offline"
   },
